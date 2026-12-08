@@ -26,6 +26,10 @@ A URP 14 NPR character shading study. The images below are actual captures from 
 
 ![Face and hair detail](docs/images/showcase_detail.png)
 
+### 光照环绕（GIF）
+
+![Light orbit](docs/images/npr_light_orbit.gif)
+
 ## 说明
 
 - 截图来自 Unity Game 视图实机运行画面；局部/细节图为同一帧的裁切，用于检查材质与描边。
