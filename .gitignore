@@ -1,0 +1,33 @@
+# Unity generated
+Library/
+Temp/
+Obj/
+Logs/
+UserSettings/
+MemoryCaptures/
+Recordings/
+.vs/
+
+# IDE
+*.csproj
+*.sln
+*.user
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Assets intentionally excluded (model/texture license)
+Assets/Model/
+Assets/Textures/
+Assets/**/*.fbx
+Assets/**/*.FBX
+Assets/**/*.pmx
+Assets/**/*.pmd
+
+# OS
+Thumbs.db
+.DS_Store
