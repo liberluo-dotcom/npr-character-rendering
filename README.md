@@ -32,5 +32,5 @@ A URP 14 NPR character shading study. The images below are actual captures from 
 
 ## 说明
 
-- 截图来自 Unity Game 视图实机运行画面；局部/细节图为同一帧的裁切，用于检查材质与描边。
+- 三张静帧为不同机位的 Unity 实机截图（1600×900）；GIF 为 Game 视图录制后裁切。
 - 角色模型与贴图仅用于非商业作品展示，数据不包含在本仓库中；版权归原作者所有。
